@@ -7,8 +7,8 @@ att man ser välkomstexten och övrig text tydligare.
 
 ## Knapp som leder till registrering (Optional). 
 `
-Height: 36px; 
-Padding: 0 16px 0 16px; 
+Height: 36px;  
+Padding: 0 16px 0 16px;  
 ` 
 Färgen på knappen bör vara en glad färg men samtidigt mycket kontrast mellan knappen
 och bakgrunden. 
