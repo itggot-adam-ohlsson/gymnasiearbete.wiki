@@ -1,0 +1,19 @@
+#####
+# Startsida
+
+Bakgrundsbild på hela sidan med en gradient overlay på 90% opacity. Detta eftersom bilden
+gör att det händer något intressant i bakgrunden men samtidigt gör den färgglada gradient overlayen
+att man ser välkomstexten och övrig text tydligare.
+
+## Knapp som leder till registrering (Optional). 
+`
+Height: 36px;
+Padding: 0 16px 0 16px;
+`
+Färgen på knappen bör vara en glad färg men samtidigt mycket kontrast mellan knappen
+och bakgrunden. 
+#####
+
+#####
+# 
+#####
