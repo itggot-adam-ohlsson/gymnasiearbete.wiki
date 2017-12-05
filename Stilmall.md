@@ -15,5 +15,8 @@ och bakgrunden.
 #####
 
 #####
-# 
+# Navigation bar
+Full bredd och en höjd på 80 eller 100px.
+
+Länkar till vänster för att det är oftast där användaren sätter musen först på sidan.
 #####
