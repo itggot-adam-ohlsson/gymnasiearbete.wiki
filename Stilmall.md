@@ -7,7 +7,8 @@ att man ser välkomstexten och övrig text tydligare.
 
 ## Knapp som leder till registrering (Optional). 
 `
-Height: 36px;
+Height: 36px;  
+
 Padding: 0 16px 0 16px; 
 `   
 
